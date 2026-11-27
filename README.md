@@ -2,6 +2,7 @@
 
 Data professional with **4+ years of experience** across SQL, Power BI, and analytics, now focused on building end-to-end data engineering solutions across Azure and modern lakehouse platforms.
 
+📄 [Download My Latest Resume (PDF)](Mohammad_DE_2027.pdf)
 ---
 
 <p><img src="https://img.shields.io/badge/TECHNICAL_SKILLS-0078D4?style=for-the-badge" alt="Technical Skills" /></p>
