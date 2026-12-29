@@ -1,0 +1,16 @@
+{
+	"name": "nexusbankadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "14073d1b-ba3c-4865-8a5a-94ca9da63305",
+		"tenantId": "f8846a08-739c-4000-9e81-f5852f35f59b"
+	}
+}
